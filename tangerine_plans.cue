@@ -25,9 +25,5 @@ tangerine: [{
 	speed_tier:    "NBN1000"
 	download_mbps: 1000
 	upload_mbps:   100
-	monthly_price: 114.9
-	promo: {
-		price:  89.9
-		months: 6
-	}
+	monthly_price: 98.9
 }]
