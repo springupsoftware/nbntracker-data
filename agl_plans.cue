@@ -7,9 +7,8 @@ agl: [{
 	upload_mbps:   10
 	monthly_price: 70.0
 	promo: {
-		price:    35.0
-		months:   3
-		end_date: "2026-12-01"
+		price:  55.0
+		months: 6
 	}
 	cis_url: "https://www.agl.com.au/content/dam/digital/agl/documents/critical-information-summary/nbn/agl-fixed-line-lower-cis.pdf"
 }, {
@@ -26,9 +25,8 @@ agl: [{
 	upload_mbps:   20
 	monthly_price: 95.0
 	promo: {
-		price:    47.0
-		months:   3
-		end_date: "2026-12-01"
+		price:  59.0
+		months: 6
 	}
 	cis_url: "https://www.agl.com.au/content/dam/digital/agl/documents/critical-information-summary/nbn/agl-fixed-line-lower-cis.pdf"
 }, {
@@ -38,9 +36,8 @@ agl: [{
 	upload_mbps:   50
 	monthly_price: 95.0
 	promo: {
-		price:    47.0
-		months:   3
-		end_date: "2026-12-01"
+		price:  59.0
+		months: 6
 	}
 	cis_url: "https://www.agl.com.au/content/dam/digital/agl/documents/critical-information-summary/nbn/agl-fixed-line-lower-cis.pdf"
 }, {
