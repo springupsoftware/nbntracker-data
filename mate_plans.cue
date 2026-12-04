@@ -23,17 +23,6 @@ mate: [{
 	}
 	cis_url: "https://www.letsbemates.com.au/critical-information-summary/"
 }, {
-	name:          "No Worries"
-	speed_tier:    "NBN100"
-	download_mbps: 97
-	upload_mbps:   19
-	monthly_price: 100.0
-	promo: {
-		price:  75.0
-		months: 6
-	}
-	cis_url: "https://www.letsbemates.com.au/critical-information-summary/"
-}, {
 	name:          "You Beaut"
 	speed_tier:    "NBN100"
 	download_mbps: 97
@@ -41,6 +30,17 @@ mate: [{
 	monthly_price: 110.0
 	promo: {
 		price:  85.0
+		months: 6
+	}
+	cis_url: "https://www.letsbemates.com.au/critical-information-summary/"
+}, {
+	name:          "No Worries"
+	speed_tier:    "NBN100"
+	download_mbps: 97
+	upload_mbps:   19
+	monthly_price: 100.0
+	promo: {
+		price:  75.0
 		months: 6
 	}
 	cis_url: "https://www.letsbemates.com.au/critical-information-summary/"
