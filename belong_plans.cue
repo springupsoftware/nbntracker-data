@@ -1,13 +1,13 @@
 package data
 
 belong: [{
-	name:          "Ultrafast"
-	speed_tier:    "NBN1000"
-	download_mbps: 1000
-	upload_mbps:   100
-	monthly_price: 110.0
+	name:          "Standard Plus"
+	speed_tier:    "NBN50"
+	download_mbps: 50
+	upload_mbps:   20
+	monthly_price: 91.0
 	promo: {
-		price:    75.0
+		price:    55.0
 		months:   6
 		end_date: "2026-12-17"
 	}
@@ -23,13 +23,13 @@ belong: [{
 		end_date: "2026-12-17"
 	}
 }, {
-	name:          "Standard Plus"
-	speed_tier:    "NBN50"
-	download_mbps: 50
+	name:          "Premium"
+	speed_tier:    "NBN100"
+	download_mbps: 100
 	upload_mbps:   20
-	monthly_price: 91.0
+	monthly_price: 95.0
 	promo: {
-		price:    55.0
+		price:    59.0
 		months:   6
 		end_date: "2026-12-17"
 	}
@@ -45,13 +45,13 @@ belong: [{
 		end_date: "2026-12-17"
 	}
 }, {
-	name:          "Premium"
-	speed_tier:    "NBN100"
-	download_mbps: 100
-	upload_mbps:   20
-	monthly_price: 95.0
+	name:          "Ultrafast"
+	speed_tier:    "NBN1000"
+	download_mbps: 1000
+	upload_mbps:   100
+	monthly_price: 110.0
 	promo: {
-		price:    59.0
+		price:    75.0
 		months:   6
 		end_date: "2026-12-17"
 	}
