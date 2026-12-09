@@ -5,9 +5,9 @@ origin: [{
 	speed_tier:    "NBN25"
 	download_mbps: 25
 	upload_mbps:   10
-	monthly_price: 95.0
+	monthly_price: 88.0
 	promo: {
-		price:  85.0
+		price:  78.0
 		months: 6
 	}
 	cis_url: "https://www.originenergy.com.au/internet/terms-conditions/critical-information-summary/"
@@ -16,9 +16,9 @@ origin: [{
 	speed_tier:    "NBN50"
 	download_mbps: 50
 	upload_mbps:   20
-	monthly_price: 109.0
+	monthly_price: 93.0
 	promo: {
-		price:  99.0
+		price:  83.0
 		months: 6
 	}
 	cis_url: "https://www.originenergy.com.au/internet/terms-conditions/critical-information-summary/"
@@ -27,9 +27,9 @@ origin: [{
 	speed_tier:    "NBN500"
 	download_mbps: 500
 	upload_mbps:   50
-	monthly_price: 114.0
+	monthly_price: 98.0
 	promo: {
-		price:  104.0
+		price:  88.0
 		months: 6
 	}
 	cis_url: "https://www.originenergy.com.au/internet/terms-conditions/critical-information-summary/"
@@ -38,9 +38,9 @@ origin: [{
 	speed_tier:    "NBN1000"
 	download_mbps: 1000
 	upload_mbps:   100
-	monthly_price: 144.0
+	monthly_price: 128.0
 	promo: {
-		price:  134.0
+		price:  118.0
 		months: 6
 	}
 	cis_url: "https://www.originenergy.com.au/internet/terms-conditions/critical-information-summary/"
