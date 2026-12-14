@@ -81,7 +81,7 @@ package data
 	enabler?: "Telcoinabox" | "Aussie Broadband" | "Superloop" | "Vocus" | "Swoop" | "None" 
 
 	// The physical Backhaul provider to the 121 POIs
-	backhaul?: "Aussie Broadband" | "Superloop" | "Vocus" | "Telstra" | "Own"
+	backhaul?: "Aussie Broadband" | "Superloop" | "Vocus" | "Telstra" | "Optus" | "Own"
 
 	// The Domestic Transit provider (often different from backhaul)
 	domestic_transit?: "Aussie Broadband" | "Superloop" | "Vocus" | "Telstra" | "Own"
