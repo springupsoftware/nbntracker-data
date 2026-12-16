@@ -21,5 +21,5 @@ providers: moosemobile: {
 		default_enabled:        true
 		supports_pd:            true
 	}
-	upstream: {}
+	upstream: backhaul: "Swoop"
 }

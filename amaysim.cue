@@ -11,5 +11,5 @@ providers: amaysim: {
 		monthly_cost: 0.0
 	}
 	ipv6: available: false
-	upstream: {}
+	upstream: backhaul: "Optus"
 }

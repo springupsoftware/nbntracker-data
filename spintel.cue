@@ -20,5 +20,5 @@ providers: spintel: {
 		assignment:             "dynamic"
 		supports_pd:            true
 	}
-	upstream: enabler: "Superloop"
+	upstream: enabler: "Optus"
 }
