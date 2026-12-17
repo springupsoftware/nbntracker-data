@@ -7,7 +7,7 @@ superloop: [{
 	upload_mbps:   10
 	monthly_price: 78.0
 	promo: {
-		price:  58.0
+		price:  48.0
 		months: 6
 	}
 	cis_url: "https://files.superloop.com/cis/residential/nbn/2026-07/SL_CIS_Residential_nbn.pdf"
@@ -51,7 +51,7 @@ superloop: [{
 	upload_mbps:   50
 	monthly_price: 109.0
 	promo: {
-		price:  84.0
+		price:  79.0
 		months: 6
 	}
 	cis_url: "https://files.superloop.com/cis/residential/nbn/2026-07/SL_CIS_Residential_nbn.pdf"
@@ -60,8 +60,12 @@ superloop: [{
 	speed_tier:    "NBN1000"
 	download_mbps: 1000
 	upload_mbps:   100
-	monthly_price: 99.0
-	cis_url:       "https://files.superloop.com/cis/residential/nbn/2026-07/SL_CIS_Residential_nbn.pdf"
+	monthly_price: 114.0
+	promo: {
+		price:  84.0
+		months: 6
+	}
+	cis_url: "https://files.superloop.com/cis/residential/nbn/2026-07/SL_CIS_Residential_nbn.pdf"
 }, {
 	name:          "Hyperspeed"
 	speed_tier:    "NBN2000"
@@ -83,7 +87,7 @@ superloop: [{
 		price:  74.0
 		months: 6
 	}
-	cis_url: "https://files.superloop.com/cis/smb/nbn/2026-07/CIS_Superloop_totalbiz.pdf"
+	cis_url: "https://files.superloop.com/cis/smb/nbn/2026-12/CIS_Superloop_totalbiz.pdf"
 }, {
 	name:          "Totalbiz 250/100"
 	speed_tier:    "NBN250"
@@ -94,18 +98,18 @@ superloop: [{
 		price:  87.0
 		months: 6
 	}
-	cis_url: "https://files.superloop.com/cis/smb/nbn/2026-07/CIS_Superloop_totalbiz.pdf"
+	cis_url: "https://files.superloop.com/cis/smb/nbn/2026-12/CIS_Superloop_totalbiz.pdf"
 }, {
 	name:          "Totalbiz 500/50"
 	speed_tier:    "NBN500"
 	download_mbps: 500
 	upload_mbps:   50
-	monthly_price: 100.0
+	monthly_price: 105.0
 	promo: {
-		price:  80.0
+		price:  85.0
 		months: 6
 	}
-	cis_url: "https://files.superloop.com/cis/smb/nbn/2026-07/CIS_Superloop_totalbiz.pdf"
+	cis_url: "https://files.superloop.com/cis/smb/nbn/2026-12/CIS_Superloop_totalbiz.pdf"
 }, {
 	name:          "Totalbiz 500/200"
 	speed_tier:    "NBN500"
@@ -122,12 +126,12 @@ superloop: [{
 	speed_tier:    "NBN750"
 	download_mbps: 750
 	upload_mbps:   50
-	monthly_price: 109.0
+	monthly_price: 114.0
 	promo: {
-		price:  89.0
+		price:  94.0
 		months: 6
 	}
-	cis_url: "https://files.superloop.com/cis/smb/nbn/2026-07/CIS_Superloop_totalbiz.pdf"
+	cis_url: "https://files.superloop.com/cis/smb/nbn/2026-12/CIS_Superloop_totalbiz.pdf"
 }, {
 	name:          "Totalbiz 1000/100"
 	speed_tier:    "NBN1000"
