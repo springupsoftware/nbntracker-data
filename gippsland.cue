@@ -3,8 +3,8 @@ package data
 providers: gippsland: {
 	name:             "Gippsland Broadband"
 	slug:             "gippsland"
-	website_url:      "https://gippslandbroadband.com.au/fixed-wireless/"
-	nbn_access_techs: ["fixed-line", "fixed-wireless"]
+	website_url:      "https://gippslandbroadband.com.au/"
 	support_location: "Australia"
-	notes:            "nbn Fixed Wireless RSP per nbn.co. Website returned 503 Service Suspended on 2026-08-24 — plans not captured."
+	nbn_access_techs: ["fixed-line", "fixed-wireless"]
+	notes: "Plans scraped from https://gippslandbroadband.com.au/our-plans; CIS PDFs linked from /support/."
 }
