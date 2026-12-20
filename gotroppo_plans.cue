@@ -41,12 +41,12 @@ gotroppo: [{
 	download_mbps: 2000
 	upload_mbps:   100
 	monthly_price: 179.95
-	cis_url:       "https://gotroppo.com.au/nbn-cis/"
+	cis_url:       "https://gotroppo.com.au/nbn-cis-hyperfast/"
 }, {
 	name:          "Go Hyperfast Ultra NBN2000/200"
 	speed_tier:    "NBN2000"
 	download_mbps: 2000
 	upload_mbps:   200
 	monthly_price: 179.95
-	cis_url:       "https://gotroppo.com.au/nbn-cis/"
+	cis_url:       "https://gotroppo.com.au/nbn-cis-hyperfast/"
 }]
