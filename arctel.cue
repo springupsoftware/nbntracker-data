@@ -4,6 +4,6 @@ providers: arctel: {
 	name:            "Arctel"
 	slug:            "arctel"
 	website_url:     "https://arctel.com.au"
-	connection_type: "unknown"
-	cgnat_opt_out:   "unknown"
+	connection_type: "IPoE"
+	cgnat_opt_out:   "paid_static_ip"
 }
