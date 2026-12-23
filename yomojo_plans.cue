@@ -8,6 +8,14 @@ yomojo: [{
 	monthly_price: 64.9
 	cis_url:       "https://yomojo-v3.yomojo.com.au/uploads/PDF/CIS/personal/Yomojo_CIS_NBN_131226_Fixed_Line.pdf"
 }, {
+	name:          "Turtle Speed"
+	speed_tier:    "NBN25"
+	download_mbps: 25
+	upload_mbps:   5
+	monthly_price: 64.9
+	cis_url:       "https://yomojo-v3.yomojo.com.au/uploads/PDF/CIS/personal/Yomojo_CIS_NBN_131226_Fixed_Wireless.pdf"
+	technology:    "nbn-fw"
+}, {
 	name:          "Brisk Speed"
 	speed_tier:    "NBN50"
 	download_mbps: 50
