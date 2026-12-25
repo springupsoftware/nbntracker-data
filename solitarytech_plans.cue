@@ -6,7 +6,7 @@ solitarytech: [{
 	download_mbps: 25
 	upload_mbps:   10
 	monthly_price: 54.0
-	cis_url:       "https://solitarytech.com.au/legal/cis/"
+	cis_url:       "https://solitarytech.com.au/legal/cis/resi-bl-fy27.pdf"
 }, {
 	name:          "Home Basic Lite"
 	speed_tier:    "NBN25"
