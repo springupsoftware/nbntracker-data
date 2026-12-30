@@ -7,7 +7,7 @@ arctel: [{
 	upload_mbps:   50
 	monthly_price: 84.99
 	promo: {
-		price:  59.99
+		price:  57.99
 		months: 6
 	}
 }, {
@@ -17,8 +17,8 @@ arctel: [{
 	upload_mbps:   50
 	monthly_price: 99.99
 	promo: {
-		price:  74.99
-		months: 6
+		price:  80.0
+		months: 12
 	}
 }, {
 	name:          "Hyper Sonic"
@@ -37,7 +37,7 @@ arctel: [{
 	upload_mbps:   10
 	monthly_price: 51.99
 	promo: {
-		price:  45.99
+		price:  38.99
 		months: 6
 	}
 }, {
