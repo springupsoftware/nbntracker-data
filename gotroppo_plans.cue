@@ -22,13 +22,6 @@ gotroppo: [{
 	monthly_price: 79.95
 	cis_url:       "https://gotroppo.com.au/nbn-cis/"
 }, {
-	name:          "Go Super Wild NBN750/50"
-	speed_tier:    "NBN750"
-	download_mbps: 750
-	upload_mbps:   50
-	monthly_price: 116.89
-	cis_url:       "https://gotroppo.com.au/nbn-cis/"
-}, {
 	name:          "Go Super Wild NBN1000/100"
 	speed_tier:    "NBN1000"
 	download_mbps: 1000
