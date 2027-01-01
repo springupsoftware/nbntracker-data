@@ -5,6 +5,7 @@ providers: purpleconnect: {
 	slug:             "purpleconnect"
 	website_url:      "https://www.purpleconnect.elgas.com.au"
 	connection_type:  "unknown"
+	cgnat:            true
 	cgnat_opt_out:    "unknown"
 	support_location: "Australia"
 	voip_available:   true
